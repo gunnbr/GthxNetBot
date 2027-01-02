@@ -1,4 +1,5 @@
 using Gthx.Bot.Interfaces;
+using MailKit;
 using MailKit.Net.Smtp;
 using MailKit.Security;
 using MimeKit;
